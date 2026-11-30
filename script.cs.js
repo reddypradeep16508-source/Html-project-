@@ -1,7 +1,3 @@
-// Hostel Room Complaint Tracker
-// Concepts used: variables, objects, arrays, loops, functions, DOM, events,
-// regular expressions, localStorage and JSON.
-
 var storageName = "hostelComplaintList";
 
 // Object containing the available complaint categories.
